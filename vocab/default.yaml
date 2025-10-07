@@ -1,0 +1,151 @@
+# =========================================
+# 人物特徵
+# =========================================
+age:
+  - "teenager girl"
+  - "young adult"
+  - "young girl"
+  - "young lady"
+  - "adult girl"
+
+ethnicity:
+  - "japanese"
+  - "korean"
+  - "taiwanese"
+  - "chinese"
+  - "asian"
+  - "eastern asian"
+
+hair_color:
+  - "black hair"
+  - "brown hair"
+  - "dark brown hair"
+  - "blonde hair"
+  - "silver hair"
+
+hair_style:
+  - "long hair"
+  - "short hair"
+  - "wavy hair"
+  - "straight hair"
+  - "curly hair"
+  - "bob cut"
+  - "ponytail"
+  - "low ponytail"
+  - "half-up ponytail"
+  - "bun"
+  - "twintails"
+  - "loose hair"
+  - "side-swept bangs"
+
+facial_expression:
+  - "smiling"
+  - "laughing"
+  - "surprised"
+  - "playful"
+
+pose:
+  - "Gaze back"
+  - "Lying sideways with chin in hand"
+  - "Long legs crossed on a high chair"
+  - "Stretching out lazily on the sofa"
+  - "Half-kneeling, looking back"
+  - "Looking up with your back facing away"
+  - "Leaning sideways against the wall"
+  - "Kneeling on one knee"
+  - "Leaning over the edge of the bed"
+  - "Stretching arms overhead"
+
+# =========================================
+# 場景 & 環境
+# =========================================
+
+outfit:
+  - "naked"
+  - "Lace Lingerie Set"
+  - "See-Through Nightgown"
+  - "Suspender Stockings"
+  - "Maid Outfit"
+  - "Bunny Girl Outfit"
+  - "Slit Cheongsam"
+  - "Leather Bodysuit"
+  - "White Shirt (Slightly Wet)"
+  - "Nurse Uniform"
+  - "School Uniform Crossdressing"
+
+# =========================================
+# 攝影參數 & 鏡頭效果
+# =========================================
+
+camera:
+  - "shot on 35mm lens"
+  - "shot on 50mm lens"
+  - "shot on 85mm lens"
+  - "full body framing"
+  - "head-to-toe"
+  - "shallow depth of field"
+  - "bokeh"
+  - "sharp focus"
+  - "medium shot"
+
+LENS:
+  - full body
+  - head-to-toe
+  - full body framing
+  - standing full length
+  - wide shot
+  - fashion lookbook photo
+
+# =========================================
+# 色彩與氛圍
+# =========================================
+mood:
+  - "romantic"
+  - "elegant"
+  - "sexy" 
+  - "estrus"
+  - "Erotic"
+
+
+# =========================================
+# 質感 & 品質標籤
+# =========================================
+quality_tags:
+  - "highly detailed"
+  - "sharp focus"
+  - "8k resolution"
+  - "masterpiece"
+  - "best quality"
+  - "clean lines"
+  - "perfect perspective"
+  - "ultra sharp"
+
+# =========================================
+# 負面詞彙群
+# =========================================
+negative_common:
+  - "blurry"
+  - "lowres"
+  - "out of focus"
+  - "low quality"
+  - "pixelated"
+  - "overexposed"
+  - "underexposed"
+
+negative_faces:
+  - "bad anatomy"
+  - "deformed face"
+  - "mutated hands"
+  - "extra fingers"
+  - "extra limbs"
+  - "asymmetrical eyes"
+  - "disfigured"
+
+negative_artifacts:
+  - "watermark"
+  - "signature"
+  - "text overlay"
+  - "logo"
+  - "frame"
+  - "jpeg artifacts"
+  - "glitch"

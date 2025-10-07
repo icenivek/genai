@@ -1,0 +1,267 @@
+# ====================================================================
+# ==                NSFW Prompt Vocabulary - V2.0                   ==
+# ==             Expanded & Structured by Gemini                    ==
+# ====================================================================
+
+# --------------------------------------------------------------------
+# --                          CHARACTER                            --
+# --------------------------------------------------------------------
+
+character_ethnicity:
+  - beautiful caucasian woman
+  - beautiful japanese woman
+  - beautiful korean woman
+  - beautiful chinese woman
+  - beautiful latin woman
+
+character_body_type:
+  - perfect body
+  - slim body
+  - slender body
+  - athletic body
+  - muscular body
+  - curvy body
+  - thick body
+  - petite
+
+character_hair:
+  - long hair
+  - short hair
+  - ponytail
+  - twin tails
+  - messy hair
+  - blonde hair
+  - black hair
+  - brown hair
+  - red hair
+
+character_details:
+  - detailed eyes
+  - beautiful detailed face
+  - perfect face
+  - freckles
+  - moles
+
+# --------------------------------------------------------------------
+# --                           AESTHETICS                           --
+# --------------------------------------------------------------------
+
+aesthetic_style:
+  - photorealistic
+  - hyperrealistic
+  - realistic
+  - cinematic
+  - film grain
+  - sharp focus
+  - soft focus
+  - shallow depth of field
+  - analog style
+
+aesthetic_lighting:
+  - cinematic lighting
+  - dramatic lighting
+  - volumetric lighting
+  - soft lighting
+  - rim lighting
+  - neon lighting
+  - moody lighting
+
+camera_and_composition:
+  - full body shot
+  - cowboy shot
+  - close-up shot
+  - extreme close-up
+  - from above
+  - from below
+  - dynamic angle
+  - wide angle
+
+quality_enhancers:
+  - masterpiece
+  - best quality
+  - ultra-detailed
+  - 4k
+  - 8k
+  - high resolution
+  - absurdres
+  - intricate details
+  - detailed skin texture
+  - visible pores
+
+# --------------------------------------------------------------------
+# --                         ENVIRONMENT                            --
+# --------------------------------------------------------------------
+
+location_indoor:
+  - in a bedroom
+  - on the bed
+  - in the shower
+  - in a bathroom
+  - in a living room
+  - in a kitchen
+  - in an office
+
+location_outdoor:
+  - on a beach
+  - in a forest
+  - by a swimming pool
+  - on a balcony
+
+# --------------------------------------------------------------------
+# --                       NSFW - CLOTHING                          --
+# --------------------------------------------------------------------
+
+nsfw_clothing:
+  - lingerie
+  - lace lingerie
+  - black lingerie
+  - white lingerie
+  - see-through lingerie
+  - transparent clothing
+  - micro bikini
+  - school uniform
+  - nurse outfit
+  - bunny girl outfit
+  - topless
+  - bottomless
+  - completely naked
+  - nude
+
+# --------------------------------------------------------------------
+# --                  NSFW - ACTIONS & POSES                      --
+# --------------------------------------------------------------------
+
+nsfw_acts_and_states:
+  - masturbating
+  - female masturbation
+  - orgasm
+  - female orgasm
+  - climaxing
+  - aroused
+  - in heat
+  - presenting her pussy
+  - sexual intercourse
+  - vaginal sex
+  - oral sex
+  - fingering
+
+nsfw_poses:
+  - legs spread
+  - on her back with legs open
+  - presenting
+  - bent over
+  - spread eagle
+  - on all fours
+  - doggy style
+  - missionary position
+  - cowgirl position
+
+nsfw_expressions_and_mood:
+  - lust
+  - lewd look
+  - seductive gaze
+  - ecstasy
+  - ecstatic expression
+  - moaning
+  - breathless
+  - pleasure
+  - ahegao
+  - sultry
+  - seductive
+  - intimate
+  - explicit
+
+nsfw_body_focus:
+  - perfect breasts
+  - large breasts
+  - small breasts
+  - perfect nipples
+  - erect nipples
+  - perfect ass
+  - round ass
+  - wide hips
+  - detailed pussy
+  - wet vagina
+  - female ejaculation
+  - squirting
+  - gushing
+  - copious vaginal fluid
+  - soaking wet
+  - dripping wet
+  - fluid on body
+  - creampie
+
+# ====================================================================
+# ==                         NEGATIVE PROMPTS                       ==
+# ====================================================================
+
+negative_common:
+  - ugly
+  - deformed
+  - disfigured
+  - morbid
+  - mutilated
+  - cloned face
+  - long neck
+  - extra limbs
+  - extra arms
+  - extra legs
+  - malformed hands
+  - mutated hands
+  - poorly drawn hands
+  - poorly drawn face
+  - bad anatomy
+  - fused fingers
+  - too many fingers
+  - anatomical nonsense
+
+negative_deformities:
+  - extra breasts
+  - multiple breasts
+  - extra nipples
+  - multiple nipples
+  - misplaced limbs
+  - misplaced breasts
+  - deformed waist
+  - unnatural waist
+  - warped torso
+  - detached limbs
+  - floating fingers
+  - disembodied hands
+
+negative_style:
+  - cartoon
+  - 3d
+  - (deformed, distorted, disfigured:1.3)
+  - poorly drawn
+  - bad anatomy
+  - wrong anatomy
+  - extra limb
+  - missing limb
+  - floating limbs
+  - (mutated hands and fingers:1.4)
+  - disconnected limbs
+  - mutation
+  - mutated
+  - ugly
+  - disgusting
+  - amputation
+
+negative_censorship:
+  - censored
+  - bar on eyes
+  - black bar
+  - mosaic censorship
+  - text
+  - watermark
+  - signature
+  - artist name
+
+negative_quality:
+  - jpeg artifacts
+  - low quality
+  - worst quality
+  - blurry
+  - bad resolution
+  - noise
+  - grain

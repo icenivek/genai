@@ -1,0 +1,362 @@
+# =========================================
+# 人物基本屬性（限定女性）
+# =========================================
+age:
+  - "little girl"
+  - "teenage girl"
+  - "young woman"
+  - "adult woman"
+  - "young girl"
+  - "young lady"
+
+identity:
+  - "female student"
+  - "schoolgirl"
+  - "office lady"
+  - "idol girl"
+  - "female model"
+  - "princess"
+  - "goddess"
+
+ethnicity:
+  - "East Asian"
+  - "Southeast Asian"
+  - "South Asian"
+  - "Black"
+  - "White"
+  - "Latina"
+  - "Middle Eastern"
+  - "Mediterranean"
+  - "Pacific Islander"
+  - "Mixed-race"
+  - "Japanese style"
+  - "Korean style"
+  - "Taiwanese style"
+
+occupation:
+  - "software engineer"
+  - "office worker"
+  - "fashion model"
+  - "photographer"
+  - "barista"
+  - "teacher"
+  - "university student"
+  - "researcher"
+  - "architect"
+  - "designer"
+  - "musician"
+  - "dancer"
+  - "athlete"
+  - "yoga instructor"
+  - "doctor"
+  - "nurse"
+  - "lawyer"
+  - "entrepreneur"
+
+# =========================================
+# 外觀特徵
+# =========================================
+hair_color:
+  - "black hair"
+  - "dark brown hair"
+  - "brown hair"
+  - "light brown hair"
+  - "ash brown hair"
+  - "auburn hair"
+  - "blonde hair"
+  - "red hair"
+
+hair_style:
+  - "long hair"
+  - "short hair"
+  - "wavy hair"
+  - "straight hair"
+  - "curly hair"
+  - "bob cut"
+  - "ponytail"
+  - "low ponytail"
+  - "half-up ponytail"
+  - "bun"
+  - "twintails"
+  - "loose hair"
+  - "side-swept bangs"
+
+bangs:
+  - "air bangs"
+  - "straight bangs"
+  - "side-swept bangs"
+  - "see-through bangs"
+
+facial_expression:
+  - "smiling"
+  - "laughing"
+  - "playful expression"
+  - "gentle smile"
+  - "serious look"
+  - "dreamy eyes"
+
+face_traits:
+  - "freckles"
+  - "beauty mark"
+  - "dimples"
+  - "almond eyes"
+  - "monolid"
+  - "double eyelids"
+  - "full lips"
+  - "thin lips"
+  - "high cheekbones"
+  - "round face"
+  - "oval face"
+  - "heart-shaped face"
+  - "straight eyebrows"
+  - "arched eyebrows"
+  - "prone position"
+
+# =========================================
+# 服飾 & 裝飾
+# =========================================
+outfit:
+  - "school uniform"
+  - "casual clothes"
+  - "cute casual outfit"
+  - "pastel cardigan and skirt"
+  - "soft knit sweater and jeans"
+  - "floral midi dress"
+  - "pleated skirt with blouse"
+  - "denim jacket and skirt"
+  - "oversized sweater with shorts"
+  - "lightweight trench with dress"
+  - "tennis-inspired cute outfit"
+  - "beret and cardigan set"
+  - "spring dress with cardigan"
+  - "romantic chiffon dress"
+  - "clean streetwear set"
+  - "smart casual with cute vibe"
+  - "cozy cardigan and wide-leg pants"
+  - "college student style outfit"
+  - "preppy style"
+  - "elegant dress"
+  - "casual streetwear"
+  - "smart casual outfit"
+  - "office attire"
+  - "summer dress"
+  - "sporty outfit"
+  - "coat and boots"
+  - "denim jacket and jeans"
+  - "evening dress"
+  - "linen suit"
+  - "trench coat and boots"
+  - "cardigan and skirt"
+  - "jumpsuit"
+  - "cheongsam"
+  - "swimsuit"
+  - "cropped top"
+  - "spaghetti strap top"
+  - "naked"
+  - "airline stewardess"
+  - "bunny girl"
+  - "maid outfit"
+  - "nurse outfit"
+  - "idol stage costumes"
+  - "cosplay outfits"
+  - "uniforms"
+  - "fashion runway outfit"
+  - "magical girl costumes"
+  - "backless dress"
+  - "slim skirt"
+  - "yoga clothes"
+  - "Upper body nudity"
+  - "Lace Lingerie Set"
+  - "See-Through Nightgown"
+  - "Suspender Stockings"
+  - "Maid Outfit"
+  - "Bunny Girl Outfit"
+  - "Slit Cheongsam"
+  - "Leather Bodysuit"
+  - "White Shirt (Slightly Wet)"
+  - "Nurse Uniform"
+  - "School Uniform Crossdressing"
+  - "Lower body nudity"
+  - "bikini"
+  - "Partly nude"
+
+accessories:
+  - "hair ribbon"
+  - "headband"
+  - "beret"
+  - "glasses"
+  - "small crossbody bag"
+  - "mini backpack"
+  - "delicate necklace"
+  - "pearl earrings"
+  - "watch"
+
+pose:
+  - "standing"
+  - "standing naturally"
+  - "full body framing"
+  - "head-to-toe"
+  - "walking"
+  - "mid-stride"
+  - "dynamic pose"
+  - "sitting gracefully"
+  - "lying down"
+  - "prone position"
+  - "looking back"
+  - "looking up"
+  - "looking down"
+  - "hands in pockets"
+  - "hands on hips"
+  - "leaning on desk"
+  - "holding hair strand"
+  - "one foot forward"
+  - "slight head tilt"
+  - "spinning motion"
+  - "peace sign near face"
+  - "finger heart pose"
+  - "cheeky wink"
+  - "bend over"
+  - "Gaze back"
+  - "Lying sideways with chin in hand"
+  - "Long legs crossed on a high chair"
+  - "Stretching out lazily on the sofa"
+  - "Half-kneeling, looking back"
+  - "Looking up with your back facing away"
+  - "Leaning sideways against the wall"
+  - "Kneeling on one knee"
+  - "Leaning over the edge of the bed"
+  - "Stretching arms overhead"
+  - "doggy style"
+
+# =========================================
+# 場景
+# =========================================
+
+setting:
+  - "studio backdrop"
+  - "minimal background"
+  - "urban street"
+  - "street background"
+  - "architectural plaza background"
+  - "park background"
+  - "seaside promenade background"
+  - "rooftop background"
+  - "train platform background"
+  - "snowy street background"
+  - "café interior background"
+  - "bookstore interior background"
+  - "gallery white wall background"
+  - "university campus"
+  - "living room"
+  - "bedroom"
+  - "hotel room"
+  - "bathroom"
+  - "storage room"
+  - "museum hall background"
+  - "entrance"
+
+lighting:
+  - "natural light"
+  - "soft lighting"
+  - "studio light"
+  - "window light"
+  - "golden hour lighting"
+  - "overcast daylight"
+  - "neon night lighting"
+
+weather:
+  - "clear sky"
+  - "cloudy"
+  - "raining"
+  - "snowy"
+
+# =========================================
+# 視覺風格
+# =========================================
+style_photography:
+  - "ultra realistic"
+  - "photorealistic"
+  - "professional photography"
+  - "cinematic lighting"
+  - "soft natural light"
+  - "fashion photography"
+  - "documentary style"
+
+camera:
+  - "shot on 35mm lens"
+  - "shot on 50mm lens"
+  - "shot on 85mm lens"
+  - "full body framing"
+  - "head-to-toe"
+  - "shallow depth of field"
+  - "bokeh"
+  - "sharp focus"
+  - "medium shot"
+
+LENS:
+  - full body
+  - head-to-toe
+  - full body framing
+  - standing full length
+  - wide shot
+  - fashion lookbook photo
+  - well-proportioned body
+  - 
+
+mood:
+  - "playful"
+  - "cheerful"
+  - "cute"
+  - "sweet smile"
+  - "friendly"
+  - "warm vibe"
+  - "romantic"
+  - "elegant"
+  - "sexy" 
+  - "estrus"
+  - "Erotic"
+
+color_palette:
+  - "pastel tones"
+  - "soft color palette"
+  - "light airy tones"
+
+quality_tags:
+  - "highly detailed"
+  - "sharp focus"
+  - "natural skin texture"
+  - "realistic lighting"
+  - "8k resolution"
+  - "masterpiece"
+  - "best quality"
+
+# =========================================
+# 負面詞彙
+# =========================================
+negative_common:
+  - "blurry"
+  - "lowres"
+  - "out of focus"
+  - "low quality"
+  - "pixelated"
+  - "distorted proportions"
+  - "bad anatomy"
+  - "deformed body"
+
+negative_faces:
+  - "bad anatomy"
+  - "deformed face"
+  - "mutated hands"
+  - "extra fingers"
+  - "extra limbs"
+  - "asymmetrical eyes"
+  - "disfigured"
+  - "blurry face"
+
+negative_artifacts:
+  - "watermark"
+  - "signature"
+  - "text overlay"
+  - "logo"
+  - "jpeg artifacts"
+  - "glitch"

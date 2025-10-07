@@ -1,0 +1,505 @@
+# =========================================
+# 人物基本屬性（限定女性）
+# =========================================
+age:
+  - "teenage girl"
+  - "young woman"
+  - "adult woman"
+  - "young girl"
+  - "young lady"
+  - "idol girl"
+  - "princess"
+  - "goddess"
+  - "college girl"
+  - "schoolgirl"
+  - "high school girl"
+  - "fresh graduate"
+  - "office lady"
+  - "housewife"
+  - "queen"
+  - "empress"
+  - "fairy maiden"
+  - "sorceress"
+  - "angelic girl"
+  - "diva"
+  - "heroine"
+  - "bride"
+  - "widow"
+
+ethnicity:
+  - "East Asian"
+  - "Southeast Asian"
+  - "South Asian"
+  - "Black"
+  - "White"
+  - "Latina"
+  - "Middle Eastern"
+  - "Mediterranean"
+  - "Pacific Islander"
+  - "Mixed-race"
+  - "Japanese style"
+  - "Korean style"
+  - "Taiwanese style"
+  # --- 新增 ---
+  - "Chinese style"
+  - "Hong Kong style"
+  - "Thai style"
+  - "Vietnamese style"
+  - "Filipina"
+  - "Indian style"
+  - "Pakistani style"
+  - "Turkish style"
+  - "Persian style"
+  - "Arabian style"
+  - "North African"
+  - "African American"
+  - "Brazilian"
+  - "Mexican"
+  - "Argentinian"
+  - "Russian"
+  - "Ukrainian"
+  - "Eastern European"
+  - "Western European"
+  - "Scandinavian"
+  - "French style"
+  - "Italian style"
+  - "Spanish style"
+  - "German style"
+  - "British style"
+  - "American style"
+  - "Australian"
+  - "New Zealander"
+  - "Hawaiian"
+  - "Polynesian"
+
+# =========================================
+# 外觀特徵
+# =========================================
+
+Porn Spot:
+  - "Wet clothes"
+  - "Breast exposure"
+  - "genital exposure"
+  - "Long and beautiful legs"
+  - "big breasts"
+  - "Young and shy"
+  - "naked body"
+  - "Big Butt"
+  - "Fair skin and large areas of exposure"
+  - "downblouse view"
+  - "sticking out tongue"
+  - "Lace underwear"
+  - "Open legs"
+  - "Boyfriend's perspective"
+  - "Slim waist"
+  - "Damaged clothes"
+  - "Body exposure"
+  - "Nipple protrusion"
+  - "cameltoe"
+  - "see-through lingerie"
+  - "panty aside"
+  - "short skirt lift"
+  - "sheer stockings"
+  - "micro bikini"
+  - "sideboob"
+  - "underboob"
+  - "cleavage focus"
+  - "crotchless panties"
+  - "backless dress"
+  - "erotic cosplay"
+  - "schoolgirl uniform"
+  - "maid outfit"
+  - "shower scene"
+  - "bedroom scene"
+  - "bath towel slipping"
+  - "teasing pose"
+  - "arched back"
+  - "spreading legs"
+  - "hands covering breasts"
+  - "mirror selfie"
+  - "POV angle"
+  - "low angle shot"
+  - "close-up hips"
+  - "underwear pulled down"
+  - "shirt unbuttoned"
+  - "rope bondage"
+  - "choker necklace"
+  - "nude"
+  - explicit
+  - porn
+  - hardcore
+  - sexually explicit
+
+# ===============================================================
+# == 女性 NSFW 主題詞彙庫 (Female NSFW Theme Vocabulary) ==
+# ===============================================================
+
+# --- 主要行為與身體狀態 ---
+# 描述核心的性行為或身體達到的狀態
+female_acts_and_states:
+  - sexual intercourse
+  - vaginal sex
+  - lesbian sex
+  - tribadism
+  - fingering
+  - masturbating
+  - orgasm
+  - female orgasm
+  - climaxing
+  - aroused
+  - in heat
+  - presenting her pussy
+  - sexual intercourse
+  - sex
+  - fucking
+  - penetration
+  - vaginal sex
+  - anal sex
+  - oral sex
+  - group sex
+  - penis in vagina
+  - erect penis
+  - aroused
+  - orgasm
+  - climax
+  - ejaculation
+  - semen
+  - cum
+
+# --- 體液與相關視覺效果 ---
+# 專注於女性體液的精準描述，避免使用帶有男性偏見的詞彙
+female_fluids:
+  - female ejaculation
+  - squirting
+  - gushing
+  - copious vaginal fluid
+  - soaking wet
+  - dripping wet
+  - clear fluid stream
+  - wet pussy
+  - dripping pussy
+  - messy
+  - fluid on body
+
+# --- 表情、情緒與氛圍 ---
+# 描述與性興奮相關的表情和情緒
+female_expressions_and_mood:
+  - lust
+  - lewd look
+  - seductive gaze
+  - ecstasy
+  - ecstatic expression
+  - moaning
+  - breathless
+  - pleasure
+  - ahegao
+
+# --- 特定姿勢 ---
+# 描述常見的性交姿勢
+female_sex_poses:
+  - doggy style
+  - missionary position
+  - cowgirl position
+  - reverse cowgirl
+  - legs spread
+  - on her back with legs open
+  - presenting
+  - bent over
+
+# =========================================
+# 服飾 & 裝飾
+# =========================================
+outfit:
+  - "uniform"
+  - "mini skirt"
+  - "Sexy pajamas"
+  - "Wearing only a bra"
+  - "Wearing only underwear"
+  - "Wet shirt"
+  - "naked"
+  - "Deep V-neck clothes"
+  - "busty sweater"
+  - "bikini"
+  - "Swimsuit"
+  - "Cosplay Clothing"
+  - "yoga pants"
+  # --- 新增 ---
+  - "lace lingerie"
+  - "corset"
+  - "fishnet stockings"
+  - "garter belt"
+  - "thigh-high socks"
+  - "see-through dress"
+  - "transparent lingerie"
+  - "cheongsam"
+  - "qipao with slit"
+  - "maid outfit"
+  - "nurse outfit"
+  - "schoolgirl outfit"
+  - "office suit with skirt"
+  - "tight jeans"
+  - "crop top"
+  - "tank top"
+  - "halter neck top"
+  - "tube top"
+  - "low-rise shorts"
+  - "hot pants"
+  - "leather jacket"
+  - "catsuit"
+  - "latex bodysuit"
+  - "bunny suit"
+  - "Christmas outfit"
+  - "kimono falling open"
+  - "bath towel"
+  - "apron only"
+  - "nude"
+
+pose:
+  - "Caressing breasts"
+  - "Touching private parts"
+  - "Lift your butt"
+  - "Looking up"
+  - "lying in bed"
+  - "prone position"
+  - "looking back"
+  - "Gaze back"
+  - "Lying sideways with chin in hand"
+  - "Long legs crossed on a high chair"
+  - "Stretching out lazily on the sofa"
+  - "Half-kneeling, looking back"
+  - "Looking up with your back facing away"
+  - "Leaning sideways against the wall"
+  - "Kneeling on one knee"
+  - "Leaning over the edge of the bed"
+  - "Stretching arms overhead"
+  - "doggy style"
+  - "arched back"
+  - "straddling a chair"
+  - "hands behind head"
+  - "hands on hips"
+  - "one leg raised on table"
+  - "lying on stomach kicking legs up"
+  - "cross-legged on the floor"
+  - "bending forward with hands on knees"
+  - "squatting pose"
+  - "sitting on the edge of the bed"
+  - "lying on side with one leg bent"
+  - "crawling on all fours"
+  - "spreading legs"
+  - "pin-up pose"
+  - "leaning on railing"
+  - "standing against the wall"
+  - "posing in front of a mirror"
+  - "selfie pose"
+  - "hands covering chest"
+  - "covering face shyly"
+
+mood:
+  - "playful"
+  - "cute"
+  - "sweet smile"
+  - "friendly"
+  - "romantic"
+  - "elegant"
+  - "sexy" 
+  - "estrus"
+  - "Erotic"
+  - "flirty"
+  - "seductive gaze"
+  - "shy and blushing"
+  - "innocent"
+  - "teasing"
+  - "lustful"
+  - "provocative"
+  - "intimate"
+  - "tender"
+  - "mischievous"
+  - "confident"
+  - "dominant"
+  - "submissive"
+  - "wild"
+  - "melancholic beauty"
+  - "dreamy look"
+  - "sultry"
+  - "passionate"
+  - "hypnotic gaze"
+
+# =========================================
+# 場景
+# =========================================
+
+setting:
+  - "On the bed"
+  - "bedroom"
+  - "classroom"
+  - "spa"
+  - "bathroom"
+  - "university campus"
+  - "living room"
+  - "hotel room"
+  - "storage room"
+  - "entrance"
+  - "kitchen"
+  - "dining room"
+  - "office"
+  - "library"
+  - "locker room"
+  - "gym"
+  - "swimming pool"
+  - "rooftop"
+  - "balcony"
+  - "garden"
+  - "park bench"
+  - "street corner"
+  - "train compartment"
+  - "bus interior"
+  - "changing room"
+  - "shower stall"
+  - "sauna"
+  - "tent"
+  - "beach"
+  - "cave"
+  - "forest cabin"
+  - "countryside house"
+  - "nightclub"
+  - "bar counter"
+  - "restaurant booth"
+  - "tatami room"
+  - "traditional Japanese inn"
+  - "hospital room"
+  - "doctor's office"
+  - "corridor"
+  - "warehouse"
+
+# =========================================
+# 視覺風格
+# =========================================
+style_photography:
+  - "ultra realistic"
+  - "photorealistic"
+  - "professional photography"
+  - "cinematic lighting"
+  - "soft natural light"
+  - "studio lighting"
+  - "fashion photography"
+  - "documentary style"
+  - "lifestyle photography"
+  - "street photography"
+
+quality_tags:
+  - "highly detailed"
+  - "sharp focus"
+  - "realistic lighting"
+  - "balanced contrast"
+  - "film grain"
+  - "natural skin texture"
+  - "visible pores"
+  - "fine skin details"
+  - "skin imperfections"
+  - "high dynamic range"
+  - "8k resolution"
+  - "masterpiece"
+  - "best quality"
+  - perfect skin
+  - smooth skin
+  - even skin tone
+  - detailed skin texture
+  - realistic skin
+
+# =========================================
+# 負面詞彙
+# =========================================
+negative_common:
+  - "blurry"
+  - "lowres"
+  - "out of focus"
+  - "low quality"
+  - "pixelated"
+  - "distorted proportions"
+  - "bad anatomy"
+  - "deformed body"
+  - "oversaturated"
+  - "flat colors"
+
+negative_faces:
+  - "bad anatomy"
+  - "deformed face"
+  - "mutated hands"
+  - "extra fingers"
+  - "extra limbs"
+  - "extra legs"
+  - "asymmetrical eyes"
+  - "disfigured"
+  - "blurry face"
+  - "plastic skin"
+  - "smooth skin"
+  - "airbrushed face"
+  - "doll-like"
+
+negative_artifacts:
+  - "watermark"
+  - "signature"
+  - "text overlay"
+  - "logo"
+  - "jpeg artifacts"
+  - "render artifacts"
+  - "glitch"
+  - "3d render"
+  - "cartoonish"
+  - multiple heads
+  - two heads
+  - extra limbs
+  - extra arms
+  - extra legs
+  - malformed hands
+  - mutated hands
+  - deformed
+  - disfigured
+  - mutated
+  - poorly drawn face
+  - bad anatomy
+  - blurry
+  - child
+  - childlike
+  - Elderly
+
+negative_deformities:
+  # --- 針對問題 1, 4, 5: 身體構造、額外部位、腰部變形 ---
+  - bad anatomy
+  - malformed body parts
+  - deformed body
+  - extra limbs
+  - extra arms
+  - extra legs
+  - extra breasts
+  - multiple breasts
+  - extra nipples
+  - multiple nipples
+  - misplaced limbs
+  - misplaced breasts
+  - deformed waist
+  - unnatural waist
+  - warped torso
+  - anatomical nonsense
+
+  # --- 針對問題 2: 手指/四肢錯位 ---
+  - detached limbs
+  - floating fingers
+  - disembodied hands
+  - poorly drawn hands
+  - malformed hands
+
+  # --- 針對問題 3: 下半身皮膚品質不佳 ---
+  - dark skin
+  - shadowed groin
+  - blotchy skin
+  - uneven skin tone
+  - poor skin quality
+  - bad skin
+  - jpeg artifacts
+  
+  # --- 針對問題 6: 衣服與身體融合 ---
+  - fused clothing
+  - merged clothes
+  - clothing morphing
+  - skin texture on clothing
